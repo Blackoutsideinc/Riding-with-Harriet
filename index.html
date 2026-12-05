@@ -20,6 +20,25 @@ a{color:#f4b161}a:hover{color:#ffd29a}
 .track{animation:roll 120s linear infinite}.track:hover{animation-play-state:paused}.track2{animation:roll 100s linear infinite}.track2:hover{animation-play-state:paused}@keyframes roll{from{transform:translateX(0)}to{transform:translateX(-50%)}}@media (prefers-reduced-motion:reduce){.track,.track2{animation:none}}
 .herofade{-webkit-mask-image:linear-gradient(to bottom,#000 89%,transparent 100%);mask-image:linear-gradient(to bottom,#000 89%,transparent 100%)}
 .fadeleft{-webkit-mask-image:linear-gradient(to right,transparent 0%,#000 35%);mask-image:linear-gradient(to right,transparent 0%,#000 35%)}
+@media (max-width: 640px){
+.navlink{display:none!important}
+header nav{padding:10px 16px!important}
+.heroimg{min-height:0!important}
+.herobody{height:auto!important;margin-top:-30px!important}
+.heroinner{padding:56px 18px 36px!important;gap:22px!important}
+[style*="font-size: 52px"],[style*="font-size: 48px"]{font-size:34px!important}
+[style*="font-size: 46px"]{font-size:32px!important}
+[style*="font-size: 40px"]{font-size:30px!important}
+[style*="font-size: 18px"]{font-size:16px!important}
+section[style*="padding: 88px 24px"],section[style*="padding: 72px 24px"]{padding:52px 18px!important}
+div[style*="justify-content: center; gap: 24px"]{gap:14px!important}
+article[style*="flex: 0 1 280px"]{flex:0 1 calc(50% - 7px)!important}
+article[style*="flex: 0 1 280px"] img{height:160px!important}
+article[style*="flex: 0 1 280px"]>div{padding:12px 12px 14px!important}
+article[style*="flex: 0 1 280px"] h3{font-size:17px!important}
+article[style*="flex: 0 1 280px"] p{font-size:13px!important}
+.track img{width:280px!important;height:230px!important}
+}
 </style>
 </head>
 <body>
@@ -29,22 +48,22 @@ a{color:#f4b161}a:hover{color:#ffd29a}
 <header style="position: sticky; top: 0; z-index: 20; background: rgba(26,15,38,0.92); border-bottom: 1px solid rgba(244,177,97,0.25)">
 <nav style="max-width: 1240px; margin: 0 auto; padding: 14px 24px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px 28px">
 <a href="#top" style="font-family: 'League Spartan', sans-serif; font-weight: 800; font-size: 22px; letter-spacing: 0.02em; text-transform: uppercase; color: #f4b161; text-decoration: none; margin-right: auto">Riding with Harriet</a>
-<a href="#about" style="color: #ffffff; text-decoration: none; font-weight: 600; font-size: 15px">The Project</a>
-<a href="#screenings" style="color: #ffffff; text-decoration: none; font-weight: 600; font-size: 15px">Screenings</a>
-<a href="#journey" style="color: #ffffff; text-decoration: none; font-weight: 600; font-size: 15px">The Journey</a>
-<a href="#team" style="color: #ffffff; text-decoration: none; font-weight: 600; font-size: 15px">Team</a>
-<a href="#support" style="color: #ffffff; text-decoration: none; font-weight: 600; font-size: 15px">Support</a>
+<a class="navlink" href="#about" style="color: #ffffff; text-decoration: none; font-weight: 600; font-size: 15px">The Project</a>
+<a class="navlink" href="#screenings" style="color: #ffffff; text-decoration: none; font-weight: 600; font-size: 15px">Screenings</a>
+<a class="navlink" href="#journey" style="color: #ffffff; text-decoration: none; font-weight: 600; font-size: 15px">The Journey</a>
+<a class="navlink" href="#team" style="color: #ffffff; text-decoration: none; font-weight: 600; font-size: 15px">Team</a>
+<a class="navlink" href="#support" style="color: #ffffff; text-decoration: none; font-weight: 600; font-size: 15px">Support</a>
 <a href="https://donorbox.org/donate-to-black-outside" style="background: #f4b161; color: #2a1740; text-decoration: none; font-weight: 700; font-size: 15px; padding: 12px 22px; border-radius: 999px">Donate</a>
 </nav>
 </header>
 
 <!-- HERO -->
 <section id="top" style="position: relative; background: #111111">
-<img src="images/hero-map.jpg" alt="Riding with Harriet: a portrait of Harriet Tubman over a map of Maryland’s Eastern Shore beside a young rider on a bike, with the line Retracing Harriet Tubman’s journey to freedom by bike" class="herofade" style="display: block; width: 100%; aspect-ratio: 1920 / 1030; height: auto; min-height: 320px; object-fit: cover; object-position: center top">
-<div style="position: relative; margin-top: -140px; height: 560px; overflow: hidden">
+<img src="images/hero-map.jpg" alt="Riding with Harriet: a portrait of Harriet Tubman over a map of Maryland’s Eastern Shore beside a young rider on a bike, with the line Retracing Harriet Tubman’s journey to freedom by bike" class="herofade heroimg" style="display: block; width: 100%; aspect-ratio: 1920 / 1030; height: auto; min-height: 320px; object-fit: cover; object-position: center top">
+<div class="herobody" style="position: relative; margin-top: -140px; height: 560px; overflow: hidden">
 <img class="fadein" src="images/stop-red-bridges.jpg" alt="Youth riders resting along a stream on the Underground Railroad route in Maryland" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 60%">
 <div style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(17,17,17,0) 0%, rgba(42,23,64,0.55) 45%, rgba(42,23,64,0.92) 100%)"></div>
-<div style="position: relative; max-width: 1240px; margin: 0 auto; padding: 220px 24px 0; display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 32px">
+<div class="heroinner" style="position: relative; max-width: 1240px; margin: 0 auto; padding: 220px 24px 0; display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 32px">
 <div style="flex: 1 1 460px; min-width: 0">
 <p style="margin: 0 0 10px; font-weight: 700; font-size: 15px; color: #f4b161; text-transform: uppercase; letter-spacing: 0.08em">Community film screenings · February–March 2027</p>
 <h1 class="glow" style="margin: 0; font-family: 'League Spartan', sans-serif; font-weight: 800; font-size: 52px; line-height: 1.02; text-transform: uppercase; color: #f4b161">Retracing Harriet Tubman’s journey to freedom by bike</h1>
